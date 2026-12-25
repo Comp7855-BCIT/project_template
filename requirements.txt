@@ -1,0 +1,12 @@
+# Python 3.15 starter requirements for the COMP 7855 team project.
+# Grow this list as your project adds functionality.
+Flask==3.1.2
+firebase-admin==6.5.0
+requests==2.32.3
+python-dotenv==1.0.1
+gunicorn==23.0.0
+
+# Testing / security (installed locally and in CI)
+pytest
+pytest-cov
+bandit
