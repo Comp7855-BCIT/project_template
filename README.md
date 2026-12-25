@@ -6,7 +6,7 @@
 | Team / repo name | `7855-202710-team-<NN>` |
 |---|---|
 | **Product Owner (Sprint 1)** | |
-| **Team members** | 1. <br>2. <br>3. <br>4. |
+| **Team members (3–5)** | 1. <br>2. <br>3. <br>4. <br>5. |
 
 ## Project Overview
 
